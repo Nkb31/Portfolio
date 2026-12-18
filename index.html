@@ -15,7 +15,7 @@
 </head>
 <body>
 <header><div class="wrap bar">
- <a class="logo" href="#home" aria-label="Nishanta home">NKB<span>.</span></a>
+ <a class="logo" href="#home" aria-label="Nishanta home"><img src="assets/terminal.svg" alt="">NKB<span>.</span></a>
  <nav id="nav"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
  <div class="actions">
  <a class="btn small" href="assets/Nishanta-Bhuyan.pdf" target="_blank" rel="noopener">Resume <img src="assets/arrow-up-right.svg" alt=""></a>
@@ -27,10 +27,11 @@
   <div class="hero">
    <div class="intro">
     <h1><b>Nishanta</b> <b>Kumar Bhuyan<span>.</span></b></h1>
-    <p>I'm a <strong>full-stack developer</strong> studying electronics and communication engineering at <strong>NIT Silchar</strong>.</p>
+    <p>I'm a <strong>full-stack developer</strong> and ECE student at <strong>NIT Silchar</strong>. I build web apps with React and Node.js, and small games for fun.</p>
     <div class="buttons"><a class="btn primary" href="#projects">View projects <img src="assets/arrow-down.svg" alt=""></a><a href="#contact">Get in touch <img src="assets/arrow-up-right.svg" alt=""></a></div>
    </div>
    <div class="desk">
+    <svg class="shine" viewBox="0 0 60 64" aria-hidden="true"><path d="M22 0Q24 25 44 27Q24 29 22 54Q20 29 0 27Q20 25 22 0"/><path fill="currentColor" d="M49 36Q50 48 60 50Q50 51 49 64Q48 51 38 50Q48 48 49 36"/></svg>
     <img src="assets/desk.webp" width="1254" height="1254" alt="A miniature developer desk with headphones, a plant and coffee" fetchpriority="high">
     <div class="screen">
      <video muted loop playsinline preload="none" poster="assets/frost-still.png" src="assets/frost.mp4" aria-label="Pixel art mountain sunset"></video>
@@ -42,6 +43,7 @@
   <div class="base">
    <div class="social"><a href="https://github.com/Nkb31" aria-label="GitHub"><img src="assets/github.svg" alt=""></a><a href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a><a href="mailto:nishantabhuyan71@gmail.com" aria-label="Email Nishanta"><img src="assets/mail.svg" alt=""></a><button id="play" aria-label="Play Pixel Sprint" title="Play Pixel Sprint" aria-haspopup="dialog"><svg width="23" height="20" viewBox="0 0 24 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 4h10q3 0 4 4l1 6q0 5-4 2l-3-3H9l-3 3q-4 3-4-2l1-6q1-4 4-4zM6 9h5M8.5 6.5v5M15 10h2M17 8h2"/></svg></button></div>
    <div class="controls">
+   <span class="scene" aria-live="polite">Frostbound</span>
    <button id="playback" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg></button>
    <div class="worlds" role="group" aria-label="Change landscape">
     <button data-world="frost" aria-pressed="true" aria-label="Frostbound" title="Frostbound"><svg viewBox="0 0 24 24"><path d="M2 19 9 5l7 14H2Zm11-7 3-5 6 12h-6M7 10l2 2 2-2"/></svg></button>
@@ -75,12 +77,15 @@
 </div></section>
 <section id="about" class="wrap">
  <div><h2>About me<span>.</span></h2>
- <p>I'm studying Electronics and Communication Engineering at the National Institute of Technology Silchar, where I expect to graduate in May 2028.</p>
- <p>I like tracing a feature through the whole stack, from a click in React to a record in MongoDB.</p>
+ <p>I went to school in Guwahati and now study Electronics and Communication Engineering at NIT Silchar. I expect to graduate in May 2028.</p>
+ <p>I like following a click through an app. In my banking project, that meant connecting a withdrawal button to a permissions check, a balance update and a permanent record in MongoDB.</p>
+ <p>For a change of pace, I draw with code. The little computer in <button class="sprint-link" aria-haspopup="dialog">Pixel Sprint</button> is made entirely of rectangles.</p>
  <a class="btn" href="assets/Nishanta-Bhuyan.pdf" download>Download resume <img src="assets/download.svg" alt=""></a></div>
  <dl><dt>Languages</dt><dd>JavaScript, C++, C, Java</dd><dt>Frontend</dt><dd>React, HTML, CSS</dd><dt>Backend &amp; data</dt><dd>Node.js, Express, MongoDB, Firebase Auth</dd><dt>Tools &amp; deployment</dt><dd>Git, GitHub, Postman, Render, Vercel</dd></dl>
 </section>
-<section id="contact"><div class="wrap">
+<section id="contact">
+<img class="journey" src="docs/journey.png" width="480" height="100" loading="lazy" alt="Pixel art of a sunset train crossing a river">
+<div class="wrap">
 <h2>Let's talk<span>.</span></h2>
 <p>Have a project in mind or an opportunity to share?</p>
 <div class="email"><a href="mailto:nishantabhuyan71@gmail.com">nishantabhuyan71@gmail.com</a><button id="copy" aria-label="Copy email address"><img src="assets/copy.svg" alt=""></button><output></output></div>

@@ -122,7 +122,7 @@
     hint.textContent = 'Paused. Tap or press Space to resume.'
     draw()
   }
-  document.querySelector('#play').onclick = () => {
+  document.querySelector('.sprint-link').onclick = document.querySelector('#play').onclick = () => {
     reset()
     game.showModal()
   }

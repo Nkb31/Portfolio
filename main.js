@@ -45,6 +45,7 @@ for (const dialog of document.querySelectorAll('dialog')) {
 }
 function selectWorld(index) {
   root.dataset.world = worlds[index].dataset.world
+  $('.scene').textContent = worlds[index].title
   worlds.forEach((button, i) => {
     button.setAttribute('aria-pressed', i === index)
     clips[i].hidden = i !== index
