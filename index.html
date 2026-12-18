@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-world="frost">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nishanta Kumar Bhuyan — Full-stack Developer</title>
+<meta name="description" content="Explore Nishanta Kumar Bhuyan’s full-stack projects in React, Node.js and MongoDB. Electronics and Communication Engineering student at NIT Silchar.">
+<link rel="icon" href="assets/terminal.svg">
+<link rel="preload" as="font" href="assets/manrope.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/desk.webp">
+<script defer src="assets/motion.js"></script>
+<script defer src="main.js"></script>
+<script defer src="arcade.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="logo" href="#home" aria-label="Nishanta home">NKB<span>.</span></a>
+ <nav id="nav"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <div class="actions">
+ <a class="btn small" href="assets/Nishanta-Bhuyan.pdf" target="_blank" rel="noopener">Resume <img src="assets/arrow-up-right.svg" alt=""></a>
+ <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><img src="assets/menu.svg" alt=""></button></div>
+</div></header>
+<main>
+<section id="home">
+ <div class="wrap hub">
+  <div class="hero">
+   <div class="intro">
+    <h1><b>Nishanta</b> <b>Kumar Bhuyan<span>.</span></b></h1>
+    <p>I'm a <strong>full-stack developer</strong> studying electronics and communication engineering at <strong>NIT Silchar</strong>.</p>
+    <div class="buttons"><a class="btn primary" href="#projects">View projects <img src="assets/arrow-down.svg" alt=""></a><a href="#contact">Get in touch <img src="assets/arrow-up-right.svg" alt=""></a></div>
+   </div>
+   <div class="desk">
+    <img src="assets/desk.webp" width="1254" height="1254" alt="A miniature developer desk with headphones, a plant and coffee" fetchpriority="high">
+    <div class="screen">
+     <video muted loop playsinline preload="none" poster="assets/frost-still.png" src="assets/frost.mp4" aria-label="Pixel art mountain sunset"></video>
+     <video muted loop playsinline preload="none" poster="assets/city-still.png" src="assets/city.mp4" aria-label="Pixel art city at dusk" hidden></video>
+     <video muted loop playsinline preload="none" poster="assets/pitch-still.png" src="assets/pitch.mp4" aria-label="Pixel art football stadium" hidden></video>
+    </div>
+   </div>
+  </div>
+  <div class="base">
+   <div class="social"><a href="https://github.com/Nkb31" aria-label="GitHub"><img src="assets/github.svg" alt=""></a><a href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a><a href="mailto:nishantabhuyan71@gmail.com" aria-label="Email Nishanta"><img src="assets/mail.svg" alt=""></a><button id="play" aria-label="Play Pixel Sprint" title="Play Pixel Sprint" aria-haspopup="dialog"><svg width="23" height="20" viewBox="0 0 24 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 4h10q3 0 4 4l1 6q0 5-4 2l-3-3H9l-3 3q-4 3-4-2l1-6q1-4 4-4zM6 9h5M8.5 6.5v5M15 10h2M17 8h2"/></svg></button></div>
+   <div class="controls">
+   <button id="playback" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg></button>
+   <div class="worlds" role="group" aria-label="Change landscape">
+    <button data-world="frost" aria-pressed="true" aria-label="Frostbound" title="Frostbound"><svg viewBox="0 0 24 24"><path d="M2 19 9 5l7 14H2Zm11-7 3-5 6 12h-6M7 10l2 2 2-2"/></svg></button>
+    <button data-world="city" aria-pressed="false" aria-label="Skyline" title="Skyline"><svg viewBox="0 0 24 24"><path d="M2 20h20M4 20V9h5v11m0-11V5h6v15m0-9h5v9M12 5V2"/></svg></button>
+    <button data-world="pitch" aria-pressed="false" aria-label="Kickoff" title="Kickoff"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M12 5v14M2 9h3v6H2m20-6h-3v6h3"/></svg></button>
+   </div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="projects"><div class="wrap">
+ <h2>Selected work<span>.</span></h2>
+ <article>
+   <img class="object" loading="lazy" width="720" height="720" alt="" src="assets/disk.webp">
+   <div class="details"><h3>InterviewIQ</h3><p>Practice technical interview questions by subject in a private session.</p><small>React · Express · MongoDB · Node.js</small>
+   </div>
+   <div class="repos"><button class="preview" data-demo="practice" aria-haspopup="dialog">Try demo</button><a href="https://github.com/Nkb31/InterviewIQ">GitHub <img src="assets/arrow-up-right.svg" alt=""></a></div>
+ </article>
+ <article>
+   <img class="object" loading="lazy" width="720" height="720" alt="" src="assets/safe.webp">
+   <div class="details"><h3>Bank Transaction System</h3><p>A banking app with role-based access and a permanent transaction history.</p><small>React · Node.js · MongoDB Atlas · Render</small>
+   </div>
+   <div class="repos"><button class="preview" data-demo="ledger" aria-haspopup="dialog">Try demo</button><a href="https://github.com/Nkb31/bts-frontend">Frontend <img src="assets/arrow-up-right.svg" alt=""></a><a href="https://github.com/Nkb31/bank-transaction-system">Backend <img src="assets/arrow-up-right.svg" alt=""></a></div>
+ </article>
+ <article>
+   <img class="object" loading="lazy" width="720" height="720" alt="" src="assets/film.webp">
+   <div class="details"><h3>Movie Recommendation App</h3><p>Search TMDB and save favourite films as you browse.</p><small>React · Context API · TMDB</small>
+   </div>
+   <div class="repos"><button class="preview" data-demo="movies" aria-haspopup="dialog">Try demo</button><a href="https://github.com/Nkb31/movie-card-react-app">GitHub <img src="assets/arrow-up-right.svg" alt=""></a></div>
+ </article>
+</div></section>
+<section id="about" class="wrap">
+ <div><h2>About me<span>.</span></h2>
+ <p>I'm studying Electronics and Communication Engineering at the National Institute of Technology Silchar, where I expect to graduate in May 2028.</p>
+ <p>I like tracing a feature through the whole stack, from a click in React to a record in MongoDB.</p>
+ <a class="btn" href="assets/Nishanta-Bhuyan.pdf" download>Download resume <img src="assets/download.svg" alt=""></a></div>
+ <dl><dt>Languages</dt><dd>JavaScript, C++, C, Java</dd><dt>Frontend</dt><dd>React, HTML, CSS</dd><dt>Backend &amp; data</dt><dd>Node.js, Express, MongoDB, Firebase Auth</dd><dt>Tools &amp; deployment</dt><dd>Git, GitHub, Postman, Render, Vercel</dd></dl>
+</section>
+<section id="contact"><div class="wrap">
+<h2>Let's talk<span>.</span></h2>
+<p>Have a project in mind or an opportunity to share?</p>
+<div class="email"><a href="mailto:nishantabhuyan71@gmail.com">nishantabhuyan71@gmail.com</a><button id="copy" aria-label="Copy email address"><img src="assets/copy.svg" alt=""></button><output></output></div>
+<footer><div><a href="https://github.com/Nkb31">GitHub</a><a href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308">LinkedIn</a></div><a href="#home">Back to top <img src="assets/arrow-up.svg" alt=""></a></footer>
+</div></section>
+</main>
+<dialog id="arcade" aria-labelledby="game-title">
+  <div class="titlebar">
+    <h3 id="game-title">Pixel Sprint</h3>
+    <form method="dialog"><button aria-label="Close game"><img src="assets/x.svg" alt=""></button></form>
+  </div>
+  <div class="console">
+    <div class="scores">Score <strong id="score">0</strong> <span>Best <strong id="best">0</strong></span></div>
+    <canvas width="480" height="240" aria-label="Jump over the blocks"></canvas>
+    <p id="hint" aria-live="polite">Jump over the blocks. Tap or press Space.</p>
+    <div class="pad"><button class="btn primary" id="jump" autofocus>Start game</button><button class="btn" id="pause" disabled>Pause</button></div>
+  </div>
+</dialog>
+<dialog id="demo" aria-labelledby="demo-name">
+  <div class="titlebar">
+    <h3 id="demo-name"></h3>
+    <form method="dialog"><button aria-label="Close demo" autofocus><img src="assets/x.svg" alt=""></button></form>
+  </div>
+  <div class="sample" id="practice" hidden>
+    <p>Practice with a sample interview question.</p>
+    <h4 aria-live="polite"></h4>
+    <p class="answer" aria-live="polite" hidden></p>
+    <button class="btn primary" type="button">Show answer</button>
+  </div>
+  <div class="sample" id="ledger" hidden>
+    <p>Try a transaction with a simulated balance.</p>
+    <h4 aria-live="polite">₹1,000</h4>
+    <div class="transfers"><button class="btn primary">Deposit ₹250</button><button class="btn">Withdraw ₹250</button></div>
+    <ul aria-label="Recent transactions" aria-live="polite"></ul>
+  </div>
+  <div class="sample" id="movies" hidden>
+    <p>Save favourites from a sample movie list.</p>
+    <button class="filter" aria-pressed="false">Favourites only</button>
+    <ul></ul>
+    <p class="empty" hidden>No favourites yet. Turn off the filter and select a heart to save a movie.</p>
+  </div>
+</dialog>
+</body>
+</html>
