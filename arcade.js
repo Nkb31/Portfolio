@@ -122,10 +122,13 @@
     hint.textContent = 'Paused. Tap or press Space to resume.'
     draw()
   }
-  document.querySelector('.sprint-link').onclick = document.querySelector('#play').onclick = () => {
+  function openArcade() {
     reset()
     game.showModal()
   }
+  document.querySelectorAll('.sprint-link, #play, #pocket').forEach(button => {
+    button.onclick = openArcade
+  })
   game.onclose = () => cancelAnimationFrame(frame)
   jump.onclick = canvas.onclick = action
   pause.onclick = stop

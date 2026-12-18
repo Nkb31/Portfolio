@@ -81,6 +81,54 @@ try {
 } catch { selectWorld(0) }
 
 const nav = $('nav')
+const stereo = $('#stereo')
+const audio = stereo.querySelector('audio')
+const tracks = stereo.querySelectorAll('[data-song]')
+audio.volume = .45
+audio.onplaying = () => audio.parentElement.classList.add('playing')
+audio.onpause = audio.onwaiting = () => audio.parentElement.classList.remove('playing')
+$('#tape').onclick = () => {
+  stereo.showModal()
+  audio.play().catch(() => audio.focus())
+}
+stereo.onclose = () => audio.pause()
+for (const track of tracks) {
+  track.onclick = () => {
+    for (const choice of tracks) choice.setAttribute('aria-pressed', choice === track)
+    audio.src = 'assets/' + track.dataset.song + '.mp3'
+    audio.setAttribute('aria-label', track.textContent)
+    audio.play().catch(() => audio.focus())
+  }
+}
+
+let printIndex = 0
+// Browsers can treat local files as separate origins and ignore download.
+if (location.protocol === 'file:') {
+  const save = $('#save-print')
+  save.removeAttribute('download')
+  save.target = '_blank'
+  save.rel = 'noopener'
+  save.textContent = 'Open PNG ↗'
+}
+function showPostcard(index) {
+  printIndex = index
+  const scene = worlds[index]
+  const preview = $('#print')
+  preview.src = 'assets/' + scene.dataset.world + '-print.png'
+  preview.alt = scene.title + ' pixel postcard'
+  $('#save-print').href = preview.src
+  if (!motion.matches) {
+    preview.animate([
+      {transform:'translateY(-20px)', opacity:0},
+      {transform:'translateY(0)', opacity:1}
+    ], {duration:360, easing:'ease-out'})
+  }
+}
+$('#camera').onclick = () => {
+  $('#prints').showModal()
+  showPostcard(worlds.findIndex(world => world.dataset.world === root.dataset.world))
+}
+$('#next-print').onclick = () => showPostcard((printIndex + 1) % worlds.length)
 const menu = $('#menu')
 function toggleMenu(open) {
   nav.classList.toggle('open', open)

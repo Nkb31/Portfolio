@@ -101,6 +101,15 @@ I built the site with **HTML, CSS and JavaScript**. Each scene is an eight-secon
 
 [View the homepage code](index.html) &nbsp; · &nbsp; [Explore the interactions](main.js) &nbsp; · &nbsp; [Open a still preview](docs/portfolio.png)
 
+## Retro shelf
+
+| <img src="assets/tape.webp" width="110" alt="Orange cassette"> | <img src="assets/pocket.webp" width="110" alt="Handheld game console"> | <img src="assets/camera.webp" width="110" alt="Instant camera"> |
+| :---: | :---: | :---: |
+| **Mixtape** | **Pixel Sprint** | **Instant camera** |
+| Listen to [Sunset Drive](assets/sunset.mp3) or [Neon Run](assets/neon.mp3). | Launch the arcade game. | Save a pixel-art postcard of the scene on the monitor. |
+
+[Visit the shelf](https://nishanta-bhuyan.vercel.app/#shelf)
+
 ## Pixel Sprint
 
 <p align="center">

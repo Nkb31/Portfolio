@@ -21,7 +21,7 @@
 <body>
 <header><div class="wrap bar">
  <a class="logo" href="#home" aria-label="Nishanta home"><img src="assets/terminal.svg" alt="">NKB<span>.</span></a>
- <nav id="nav"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <nav id="nav"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#shelf">Retro shelf</a><a href="#contact">Contact</a></nav>
  <div class="actions">
  <button id="theme" aria-label="Dark mode" aria-pressed="false">
    <img class="moon" src="assets/moon.svg" alt="">
@@ -51,6 +51,12 @@
   </div>
   <div class="base">
    <div class="social"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31" aria-label="GitHub"><img src="assets/github.svg" alt=""></a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a><a href="mailto:nishantabhuyan71@gmail.com" aria-label="Email Nishanta"><img src="assets/mail.svg" alt=""></a><button id="play" aria-label="Play Pixel Sprint" title="Play Pixel Sprint" aria-haspopup="dialog"><svg width="23" height="20" viewBox="0 0 24 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 4h10q3 0 4 4l1 6q0 5-4 2l-3-3H9l-3 3q-4 3-4-2l1-6q1-4 4-4zM6 9h5M8.5 6.5v5M15 10h2M17 8h2"/></svg></button></div>
+   <a class="shelf-link" href="#shelf">
+    <img src="assets/tape.webp" width="600" height="600" alt="">
+    <img src="assets/pocket.webp" width="600" height="600" alt="">
+    <img src="assets/camera.webp" width="600" height="600" alt="">
+    Retro shelf <img src="assets/arrow-down.svg" alt="">
+   </a>
    <div class="controls">
    <span class="scene" aria-live="polite">Frostbound</span>
    <button id="playback" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg></button>
@@ -93,6 +99,26 @@
  <a class="btn" href="assets/Nishanta-Bhuyan.pdf" download>Download resume <img src="assets/download.svg" alt=""></a></div>
  <dl><dt>Languages</dt><dd>JavaScript, C++, C, Java</dd><dt>Frontend</dt><dd>React, HTML, CSS</dd><dt>Backend &amp; data</dt><dd>Node.js, Express, MongoDB, Firebase Auth</dd><dt>Tools &amp; deployment</dt><dd>Git, GitHub, Postman, Render, Vercel</dd></dl>
 </section>
+<section id="shelf">
+ <div class="wrap">
+  <h2>Retro shelf<span>.</span></h2>
+  <p>Pick something off the shelf to play, listen or take a souvenir.</p>
+  <div class="collection">
+   <button id="tape" aria-haspopup="dialog">
+    <img src="assets/tape.webp" width="600" height="600" alt="">
+    <strong>Mixtape</strong><small>Play music</small>
+   </button>
+   <button id="pocket" aria-haspopup="dialog">
+    <img src="assets/pocket.webp" width="600" height="600" alt="">
+    <strong>Pixel Sprint</strong><small>Start a game</small>
+   </button>
+   <button id="camera" aria-haspopup="dialog">
+    <img src="assets/camera.webp" width="600" height="600" alt="">
+    <strong>Instant camera</strong><small>Make a postcard</small>
+   </button>
+  </div>
+ </div>
+</section>
 <section id="contact">
 <img class="journey" src="docs/journey.png" width="480" height="100" loading="lazy" alt="Pixel art of a sunset train crossing a river">
 <div class="wrap">
@@ -102,6 +128,34 @@
 <footer><div><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31">GitHub</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308">LinkedIn</a></div><a href="#home">Back to top <img src="assets/arrow-up.svg" alt=""></a></footer>
 </div></section>
 </main>
+<dialog id="stereo" aria-labelledby="stereo-title">
+ <div class="titlebar">
+  <h3 id="stereo-title">Mixtape</h3>
+  <form method="dialog"><button aria-label="Close music player" autofocus><img src="assets/x.svg" alt=""></button></form>
+ </div>
+ <div class="player">
+  <img src="assets/tape.webp" alt="" width="600" height="600">
+  <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="track-list" role="group" aria-label="Select track">
+   <button data-song="sunset" aria-pressed="true">A · Sunset Drive</button>
+   <button data-song="neon" aria-pressed="false">B · Neon Run</button>
+  </div>
+  <audio controls preload="none" src="assets/sunset.mp3" aria-label="Sunset Drive"></audio>
+ </div>
+</dialog>
+<dialog id="prints" aria-labelledby="prints-title">
+ <div class="titlebar">
+  <h3 id="prints-title">Instant camera</h3>
+  <form method="dialog"><button aria-label="Close camera" autofocus><img src="assets/x.svg" alt=""></button></form>
+ </div>
+ <div class="printer">
+  <img id="print" width="1440" height="976" alt="Frostbound pixel postcard" src="assets/frost-print.png">
+  <div class="pad">
+   <button class="btn" id="next-print">Next scene</button>
+   <a class="btn primary" id="save-print" href="assets/frost-print.png" download>Save PNG <img src="assets/download.svg" alt=""></a>
+  </div>
+ </div>
+</dialog>
 <dialog id="arcade" aria-labelledby="game-title">
   <div class="titlebar">
     <h3 id="game-title">Pixel Sprint</h3>
