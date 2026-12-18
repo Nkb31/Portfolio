@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+  try {
+    if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
+  } catch {}
+</script>
 <title>Nishanta Kumar Bhuyan — Full-stack Developer</title>
 <meta name="description" content="Explore Nishanta Kumar Bhuyan’s full-stack projects in React, Node.js and MongoDB. Electronics and Communication Engineering student at NIT Silchar.">
 <link rel="icon" href="assets/terminal.svg">
@@ -18,6 +23,10 @@
  <a class="logo" href="#home" aria-label="Nishanta home"><img src="assets/terminal.svg" alt="">NKB<span>.</span></a>
  <nav id="nav"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
  <div class="actions">
+ <button id="theme" aria-label="Dark mode" aria-pressed="false">
+   <img class="moon" src="assets/moon.svg" alt="">
+   <img class="sun" src="assets/sun.svg" alt="">
+ </button>
  <a class="btn small" href="assets/Nishanta-Bhuyan.pdf" target="_blank" rel="noopener">Resume <img src="assets/arrow-up-right.svg" alt=""></a>
  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><img src="assets/menu.svg" alt=""></button></div>
 </div></header>
@@ -41,7 +50,7 @@
    </div>
   </div>
   <div class="base">
-   <div class="social"><a href="https://github.com/Nkb31" aria-label="GitHub"><img src="assets/github.svg" alt=""></a><a href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a><a href="mailto:nishantabhuyan71@gmail.com" aria-label="Email Nishanta"><img src="assets/mail.svg" alt=""></a><button id="play" aria-label="Play Pixel Sprint" title="Play Pixel Sprint" aria-haspopup="dialog"><svg width="23" height="20" viewBox="0 0 24 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 4h10q3 0 4 4l1 6q0 5-4 2l-3-3H9l-3 3q-4 3-4-2l1-6q1-4 4-4zM6 9h5M8.5 6.5v5M15 10h2M17 8h2"/></svg></button></div>
+   <div class="social"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31" aria-label="GitHub"><img src="assets/github.svg" alt=""></a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a><a href="mailto:nishantabhuyan71@gmail.com" aria-label="Email Nishanta"><img src="assets/mail.svg" alt=""></a><button id="play" aria-label="Play Pixel Sprint" title="Play Pixel Sprint" aria-haspopup="dialog"><svg width="23" height="20" viewBox="0 0 24 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 4h10q3 0 4 4l1 6q0 5-4 2l-3-3H9l-3 3q-4 3-4-2l1-6q1-4 4-4zM6 9h5M8.5 6.5v5M15 10h2M17 8h2"/></svg></button></div>
    <div class="controls">
    <span class="scene" aria-live="polite">Frostbound</span>
    <button id="playback" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg></button>
@@ -60,19 +69,20 @@
    <img class="object" loading="lazy" width="720" height="720" alt="" src="assets/disk.webp">
    <div class="details"><h3>InterviewIQ</h3><p>Practice technical interview questions by subject in a private session.</p><small>React · Express · MongoDB · Node.js</small>
    </div>
-   <div class="repos"><button class="preview" data-demo="practice" aria-haspopup="dialog">Try demo</button><a href="https://github.com/Nkb31/InterviewIQ">GitHub <img src="assets/arrow-up-right.svg" alt=""></a></div>
+   <div class="repos"><button class="preview" data-demo="practice" aria-haspopup="dialog">Try demo</button><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31/InterviewIQ">GitHub <img src="assets/arrow-up-right.svg" alt=""></a></div>
  </article>
  <article>
    <img class="object" loading="lazy" width="720" height="720" alt="" src="assets/safe.webp">
+   <a class="live" href="https://bts-frontend-peach.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Bank Transaction System live site in a new tab">Live site <img src="assets/arrow-up-right.svg" alt=""></a>
    <div class="details"><h3>Bank Transaction System</h3><p>A banking app with role-based access and a permanent transaction history.</p><small>React · Node.js · MongoDB Atlas · Render</small>
    </div>
-   <div class="repos"><button class="preview" data-demo="ledger" aria-haspopup="dialog">Try demo</button><a href="https://github.com/Nkb31/bts-frontend">Frontend <img src="assets/arrow-up-right.svg" alt=""></a><a href="https://github.com/Nkb31/bank-transaction-system">Backend <img src="assets/arrow-up-right.svg" alt=""></a></div>
+   <div class="repos"><button class="preview" data-demo="ledger" aria-haspopup="dialog">Try demo</button><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31/bts-frontend">Frontend <img src="assets/arrow-up-right.svg" alt=""></a><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31/bank-transaction-system">Backend <img src="assets/arrow-up-right.svg" alt=""></a></div>
  </article>
  <article>
    <img class="object" loading="lazy" width="720" height="720" alt="" src="assets/film.webp">
    <div class="details"><h3>Movie Recommendation App</h3><p>Search TMDB and save favourite films as you browse.</p><small>React · Context API · TMDB</small>
    </div>
-   <div class="repos"><button class="preview" data-demo="movies" aria-haspopup="dialog">Try demo</button><a href="https://github.com/Nkb31/movie-card-react-app">GitHub <img src="assets/arrow-up-right.svg" alt=""></a></div>
+   <div class="repos"><button class="preview" data-demo="movies" aria-haspopup="dialog">Try demo</button><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31/movie-card-react-app">GitHub <img src="assets/arrow-up-right.svg" alt=""></a></div>
  </article>
 </div></section>
 <section id="about" class="wrap">
@@ -89,7 +99,7 @@
 <h2>Let's talk<span>.</span></h2>
 <p>Have a project in mind or an opportunity to share?</p>
 <div class="email"><a href="mailto:nishantabhuyan71@gmail.com">nishantabhuyan71@gmail.com</a><button id="copy" aria-label="Copy email address"><img src="assets/copy.svg" alt=""></button><output></output></div>
-<footer><div><a href="https://github.com/Nkb31">GitHub</a><a href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308">LinkedIn</a></div><a href="#home">Back to top <img src="assets/arrow-up.svg" alt=""></a></footer>
+<footer><div><a target="_blank" rel="noopener noreferrer" href="https://github.com/Nkb31">GitHub</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/nishanta-bhuyan-54aa35308">LinkedIn</a></div><a href="#home">Back to top <img src="assets/arrow-up.svg" alt=""></a></footer>
 </div></section>
 </main>
 <dialog id="arcade" aria-labelledby="game-title">

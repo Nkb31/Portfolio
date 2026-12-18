@@ -1,5 +1,17 @@
 const $ = selector => document.querySelector(selector)
 const root = document.documentElement
+const theme = $('#theme')
+function syncThemeButton() {
+  const dark = root.dataset.theme === 'dark'
+  theme.setAttribute('aria-pressed', String(dark))
+  theme.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
+}
+syncThemeButton()
+theme.onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'
+  syncThemeButton()
+  try { localStorage.setItem('portfolio-theme', root.dataset.theme) } catch {}
+}
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
 const worlds = [...document.querySelectorAll('.worlds button')]
 const clips = [...document.querySelectorAll('.screen video')]
