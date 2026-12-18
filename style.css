@@ -196,7 +196,7 @@ footer{height:96px;border-top:1px solid var(--line)}
   #menu{display:flex}
   header:has(.open){background:var(--bg)}
   nav{display:none;position:fixed;inset:var(--bar) 0 0;margin:0;background:var(--bg);flex-direction:column;justify-content:center;gap:16px}
-  nav.open{display:flex}
+  nav.open{display:flex;overflow-y:auto;justify-content:safe center}
   nav a{font-size:26px}
   .actions{gap:6px}
   .small{padding:0 12px;min-height:38px}
@@ -235,6 +235,10 @@ footer{height:96px;border-top:1px solid var(--line)}
   .track-list button{font-size:12px;padding:10px 6px}
   .email{gap:0;font-size:5.1vw}
   footer div{gap:14px}
+}
+@media(max-width:760px) and (max-height:450px){
+  nav.open{gap:2px}
+  nav a{font-size:18px;min-height:44px;padding:6px 0}
 }
 @keyframes pop{from{transform:scale(0)}70%{transform:scale(1.15)}}
 body:has(dialog[open]){overflow:hidden}
